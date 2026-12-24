@@ -1,17 +1,12 @@
 # Hey there, I'm Kartik👋
 
 ## About Me 🧑‍💻
-I'm a Software Developer Intern at Ilex Softhub Solution pvt lmt. 🌟, specializing in building scalable and high-performance web and mobile applications. I have a passion for solving complex problems and creating innovative solutions with cutting-edge technologies. 🚀
+I'm a full-stack developer at Ilex Softhub, building enterprise systems for Military Engineer Services (MES), used across India. I work with Angular, C#, .NET, SQL Server and PostgreSQL.
 
-## 🔧 My Skills:
-- **Languages:** C, C++, Python 🐍
-- **Web Development:** .NET Core, React.js ⚛️, AngularJS, Node.js 🌐
-- **Databases:** MongoDB, MSSQL 🗄️
-- **Web Technologies:** HTML5, CSS3, JavaScript 📑
-- **Other Technologies:** API Development, Version Control (Git) 🛠️
+The work I'm proudest of is a support control panel I built. Admins use it to resolve about 75–85% of daily support tickets themselves, without waiting for a developer.
 
-## 💼 Current Focus:
-I’m currently working at Ilex Softhub Solution pvt lmt where I collaborate with a talented team to create impactful solutions that drive client success. 🌱
+## 💼 What I Do
+I work across the full cycle: requirements, database design, APIs, front end, release and production support.
 
 ## 🚀 I’m Open To:
 - 💬 Collaborations
@@ -19,10 +14,11 @@ I’m currently working at Ilex Softhub Solution pvt lmt where I collaborate wit
 - 🌐 Discussions on the latest development trends and technologies
 
 ## 💻 My Tech Stack
-- **Frontend:** React.js ⚛️, AngularJS, HTML5, CSS3
-- **Backend:** Node.js 🌐, .NET Core
-- **Databases:** MongoDB, MSSQL
-- **Languages:** Python 🐍, C, C++
+- **Frontend:** Angular, React.js ⚛️, HTML5, CSS3, JavaScript
+- **Backend:** C#, .NET, ASP.NET Web API, Node.js 🌐
+- **Databases:** SQL Server, PostgreSQL, MongoDB 🗄️
+- **Also:** Python 🐍, Git and GitHub 🛠️
+- **AI coding tools:** Claude, Cursor and Codex, with the output reviewed before it's used
 
 ## 🌱 Let’s Connect!
 Feel free to explore my repositories, follow me for updates, or reach out for discussions on tech trends, collaboration, or new opportunities! 💬  
@@ -32,4 +28,3 @@ You can also connect with me on [LinkedIn](https://www.linkedin.com/in/itzkashya
 Email: [Email](mailto:itzkashyap2009@gmail.com) 📧
 
 Thanks for visiting my profile! 🌟 Let’s build something amazing together! 🚀
-
