@@ -22,7 +22,7 @@ I work across the full cycle: requirements, database design, APIs, front end, re
 
 ## 🌱 Let’s Connect!
 Feel free to explore my repositories, follow me for updates, or reach out for discussions on tech trends, collaboration, or new opportunities! 💬  
-You can also connect with me on [LinkedIn](https://www.linkedin.com/in/itzkashyap).
+You can also connect with me on [LinkedIn](https://www.linkedin.com/in/kartik-thakur-dev).
 
 ## 📫 How to reach me:
 Email: [Email](mailto:itzkashyap2009@gmail.com) 📧
